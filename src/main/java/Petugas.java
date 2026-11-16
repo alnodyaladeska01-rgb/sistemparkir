@@ -1,4 +1,9 @@
-public class Petugas {
+import java.io.Serializable;
+
+public class Petugas implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
     private String id;
     private String nama;
 
@@ -7,10 +12,16 @@ public class Petugas {
         this.nama = nama;
     }
 
-    public String getId() { return id; }
-    public String getNama() { return nama; }
+    public String getId() {
+        return id;
+    }
+
+    public String getNama() {
+        return nama;
+    }
 
     public void tampilkanInfo() {
-        System.out.println("ID Petugas: " + id + " | Nama: " + nama);
+        System.out.println("ID Petugas: " + id
+                + " | Nama: " + nama);
     }
 }

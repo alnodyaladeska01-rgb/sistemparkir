@@ -1,7 +1,10 @@
 public class Motor extends Kendaraan implements BisaDiskon {
+
     private boolean memilikiBox;
 
-    public Motor(String nomorPlat, String merk, int jamMasuk, boolean memilikiBox) {
+    public Motor(String nomorPlat, String merk,
+            int jamMasuk, boolean memilikiBox) {
+
         super(nomorPlat, merk, jamMasuk);
         this.memilikiBox = memilikiBox;
     }
@@ -17,7 +20,10 @@ public class Motor extends Kendaraan implements BisaDiskon {
     @Override
     public double hitungBiayaParkir(int lamaParkir) {
         double biaya = Math.max(1, lamaParkir) * 2000.0;
-        System.out.println("Abstract method Motor: biaya parkir motor = Rp" + (long) biaya);
+
+        System.out.println("Abstract method Motor: biaya parkir motor = Rp"
+                + (long) biaya);
+
         return biaya;
     }
 
@@ -36,6 +42,6 @@ public class Motor extends Kendaraan implements BisaDiskon {
 
     @Override
     public void tampilkanInfoDiskon() {
-        System.out.println("Interface BisaDiskon: Motor mendapat diskon 5%.");
+        System.out.println("Motor mendapat diskon 5%.");
     }
 }

@@ -1,4 +1,8 @@
-public class FasilitasParkir {
+import java.io.Serializable;
+
+public class FasilitasParkir implements Serializable {
+    private static final long serialVersionUID = 1L;
+
     private String namaArea;
     private int kapasitas;
 

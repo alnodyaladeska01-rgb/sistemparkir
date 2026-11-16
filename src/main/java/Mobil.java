@@ -1,7 +1,11 @@
-public class Mobil extends Kendaraan implements BisaDiskon, BisaDikenaiDenda {
+public class Mobil extends Kendaraan
+        implements BisaDiskon, BisaDikenaiDenda {
+
     private int jumlahPintu;
 
-    public Mobil(String nomorPlat, String merk, int jamMasuk, int jumlahPintu) {
+    public Mobil(String nomorPlat, String merk,
+            int jamMasuk, int jumlahPintu) {
+
         super(nomorPlat, merk, jamMasuk);
         this.jumlahPintu = jumlahPintu;
     }
@@ -17,7 +21,10 @@ public class Mobil extends Kendaraan implements BisaDiskon, BisaDikenaiDenda {
     @Override
     public double hitungBiayaParkir(int lamaParkir) {
         double biaya = Math.max(1, lamaParkir) * 5000.0;
-        System.out.println("Abstract method Mobil: biaya parkir mobil = Rp" + (long) biaya);
+
+        System.out.println("Abstract method Mobil: biaya parkir mobil = Rp"
+                + (long) biaya);
+
         return biaya;
     }
 
@@ -36,7 +43,7 @@ public class Mobil extends Kendaraan implements BisaDiskon, BisaDikenaiDenda {
 
     @Override
     public void tampilkanInfoDiskon() {
-        System.out.println("Interface BisaDiskon: Mobil mendapat diskon 10%.");
+        System.out.println("Mobil mendapat diskon 10%.");
     }
 
     @Override
@@ -46,6 +53,6 @@ public class Mobil extends Kendaraan implements BisaDiskon, BisaDikenaiDenda {
 
     @Override
     public void tampilkanInfoDenda() {
-        System.out.println("Interface BisaDikenaiDenda: Denda mobil Rp10.000 jika parkir lebih dari 8 jam.");
+        System.out.println("Denda mobil Rp10.000 jika parkir lebih dari 8 jam.");
     }
 }

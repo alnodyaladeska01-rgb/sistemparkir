@@ -1,7 +1,10 @@
 public class Truk extends Kendaraan implements BisaDikenaiDenda {
+
     private int jumlahRoda;
 
-    public Truk(String nomorPlat, String merk, int jamMasuk, int jumlahRoda) {
+    public Truk(String nomorPlat, String merk,
+            int jamMasuk, int jumlahRoda) {
+
         super(nomorPlat, merk, jamMasuk);
         this.jumlahRoda = jumlahRoda;
     }
@@ -17,7 +20,10 @@ public class Truk extends Kendaraan implements BisaDikenaiDenda {
     @Override
     public double hitungBiayaParkir(int lamaParkir) {
         double biaya = Math.max(1, lamaParkir) * 8000.0;
-        System.out.println("Abstract method Truk: biaya parkir truk = Rp" + (long) biaya);
+
+        System.out.println("Abstract method Truk: biaya parkir truk = Rp"
+                + (long) biaya);
+
         return biaya;
     }
 
@@ -36,6 +42,6 @@ public class Truk extends Kendaraan implements BisaDikenaiDenda {
 
     @Override
     public void tampilkanInfoDenda() {
-        System.out.println("Interface BisaDikenaiDenda: Denda truk Rp20.000 jika parkir lebih dari 10 jam.");
+        System.out.println("Denda truk Rp20.000 jika parkir lebih dari 10 jam.");
     }
 }
