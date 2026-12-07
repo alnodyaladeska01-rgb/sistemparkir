@@ -1,13 +1,14 @@
 public class TransaksiParkir {
 
-    // Association: transaksi menggunakan objek petugas dan kendaraan.
-    public void prosesTransaksi(Petugas petugas,
-            Kendaraan kendaraan, int jamKeluar,
+    public void prosesTransaksi(
+            Petugas petugas,
+            Kendaraan kendaraan,
+            int jamKeluar,
             ManajemenParkir sistem) {
 
-        if (petugas == null || kendaraan == null) {
+        if (petugas == null || kendaraan == null || sistem == null) {
             throw new IllegalArgumentException(
-                    "Petugas dan kendaraan wajib tersedia.");
+                    "Petugas, kendaraan, dan sistem wajib tersedia.");
         }
 
         if (jamKeluar < 0 || jamKeluar > 23) {
@@ -57,7 +58,8 @@ public class TransaksiParkir {
         System.out.println("Status transaksi: BERHASIL");
         System.out.println("==================================");
 
-        sistem.catatLog("Transaksi berhasil | Petugas: "
+        sistem.catatLog(
+                "Transaksi berhasil | Petugas: "
                 + petugas.getId()
                 + " | Plat: " + kendaraan.getNomorPlat()
                 + " | Lama: " + lamaParkir

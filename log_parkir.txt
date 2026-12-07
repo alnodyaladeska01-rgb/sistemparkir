@@ -1,1 +1,14 @@
 2026-11-16T15:11:59.386677900 - Program pertama kali dijalankan dan data awal dibuat.
+2026-11-16T15:24:30.715973700 - Transaksi berhasil | Petugas: P001 | Plat: BE1234AA | Lama: 4 jam | Total: Rp18000
+2026-11-16T15:29:26.443686200 - Program ditutup.
+2026-12-07T22:41:21.517012300 - Petugas admin berhasil login.
+2026-12-07T22:44:40.910873300 - Kendaraan ditambahkan: BE133AS | Tanggal: 2026-12-07 | Pembayaran: Cash | Keterangan: 
+2026-12-07T23:15:34.826618900 - Petugas admin berhasil login.
+2026-12-07T23:18:49.614760100 - Aplikasi ditutup.
+2026-12-07T23:28:30.219239300 - Petugas admin berhasil login.
+2026-12-07T23:28:45.421477400 - Petugas admin berhasil login.
+2026-12-07T23:28:51.246678100 - Petugas admin berhasil login.
+2026-12-07T23:29:05.329901100 - Petugas admin berhasil login.
+2026-12-07T23:29:12.641956900 - Aplikasi ditutup.
+2026-12-07T23:29:19.303534900 - Petugas admin berhasil login.
+2026-12-07T23:29:46.432061100 - Aplikasi ditutup.
